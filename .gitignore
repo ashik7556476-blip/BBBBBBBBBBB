@@ -1,0 +1,9 @@
+.ent*.env.*
+__pycache__/
+*.py[cod]
+.gradle/
+local.properties
+**/build/
+*.apk
+*.aab
+hub_data/
